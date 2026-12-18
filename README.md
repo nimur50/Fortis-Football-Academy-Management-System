@@ -2,7 +2,7 @@
 
 A management software that brings **student, billing and financial operations** of a football academy into one place.
 
-![Fortis Football Academy](images/fortis-football-academy.jpg)
+
 
 ## 📌 Overview
 
@@ -28,7 +28,7 @@ I worked on the implementation of this project, including the student, billing, 
 
 ## 🖼️ Screenshots
 
-![Dashboard](images/fortis-football-academy.jpg)
+![Fortis Football Academy](fortis-football-academy.jpg)
 
 ## 📄 License
 
